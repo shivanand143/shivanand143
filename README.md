@@ -24,7 +24,7 @@
 ## 🌐 Let's Connect
 - 📫 Email: shivanandpujari666@gmail.com  
 - 🔗 LinkedIn: [https://www.linkedin.com/in/143shiva](https://www.linkedin.com/in/143shiva)  
-- 💻 Portfolio: [jpegcompress.tech](https://jpegcompress.tech)  
+- 💻 Portfolio: [Shivanand Pujari](https://shivarp.netlify.app)  
 - 🐙 GitHub: [github.com/shivanand143](https://github.com/shivanand143)
 
 ## 🌟 Fun Fact
