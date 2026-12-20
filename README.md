@@ -61,10 +61,10 @@ Worked on a cashback and coupon platform with user authentication, referrals, of
 
 ### 🏆 Certifications
 
+- Claude Certified Developer (Anthropic)
+- AWS Academy Cloud Foundations (AWS)
 - IT Specialist – Databases (Certiport)
 - Python Training – ETHNOTECH Academic Solutions
-- Time Management – Infosys Springboard
-- Negotiation Skills – Infosys Springboard
 
 ---
 
