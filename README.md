@@ -51,7 +51,7 @@ A Python-based web application that removes backgrounds from images using image 
 
 **Technologies:** Python, Flask, rembg
 
-**MagicSaver – Cashback & Coupons Platform**
+**[MagicSaver – Cashback & Coupons Platform](https://magicsaver.netlify.app)**
 
 Worked on a cashback and coupon platform with user authentication, referrals, offers, and admin features.
 
